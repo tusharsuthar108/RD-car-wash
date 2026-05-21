@@ -2,10 +2,10 @@ import React from 'react';
 
 export default function Hero() {
   return (
-    <div id="home" className="py-5 text-center position-relative d-flex align-items-center" 
+    <div id="home" className="text-center position-relative d-flex align-items-center" 
          style={{ 
            minHeight: '85vh', 
-           marginTop: '76px', /* Prevents fixed navbar from overlapping content */
+           paddingTop: '70px', /* Offsets fixed navbar height */
            background: 'linear-gradient(rgba(255, 255, 255, 0.9), rgba(245, 247, 250, 0.95)), url("https://images.unsplash.com/photo-1601362840469-51e4d8d59085?auto=format&fit=crop&q=80&w=1200") center/cover no-repeat' 
          }}>
       <div className="container py-5">
