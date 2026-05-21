@@ -1,0 +1,38 @@
+:root {
+  --primary-red: #d92323;
+  --accent-gold: #ffb703;
+  --dark-bg: #12161a;
+  --card-bg: #1c2229;
+}
+
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+body {
+  background-color: var(--dark-bg);
+  color: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.text-primary-custom { color: var(--primary-red); }
+.text-accent-custom { color: var(--accent-gold); }
+.bg-card-custom { background-color: var(--card-bg); border: 1px solid #2d3743; }
+
+.btn-custom-red {
+  background-color: var(--primary-red);
+  color: white;
+  border: none;
+  transition: 0.3s ease;
+}
+.btn-custom-red:hover {
+  background-color: #b01c1c;
+  color: white;
+}
+
+/* Smooth scrolling offset for fixed navbar */
+section {
+  padding: 80px 0;
+}
